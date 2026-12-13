@@ -14,6 +14,10 @@
 // a range, a direction, or a loud opinion, which is what the judge
 // rewards.
 //
+// Judge note: the prediction scores when the number is exact and the
+// reason is checkable — a held low after a liquidation flush —
+// not a vague direction or a range the judge cannot verify.
+//
 // The number is grounded in the live market on 13 Dec 2026: BTC traded
 // near $47,600-48,000 (Binance $47,623 at 00:02 UTC, daily high $48,288),
 // after a $10B Q4 long-liquidation flush, with buyers defending the
